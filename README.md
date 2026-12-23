@@ -3,19 +3,28 @@
 Claude answers with a command and an explanation. You only want the command, to paste it into your other terminal. Press **Alt+C**:
 
 ```text
+user@laptop:~/project$ claude
+
+   #######
+   # ### #    Claude Code
+  #########   ~/project
+   # # # #
+
 > how do I undo my last git commit
   but keep the changes?
 
-* git reset --soft HEAD~1
+  +-------------------------+
+  | git reset --soft HEAD~1 |
+  +-------------------------+
 
   Changes stay staged. Use git reset HEAD~1
   to keep them unstaged. If you already
   pushed, this needs a force push afterwards.
 
-[Alt+C] Copied: git reset --soft HEAD~1
+> _
 ```
 
-Two commands in the answer, and you get the one you asked for. No mouse, no highlighting.
+**Alt+C** has copied `git reset --soft HEAD~1` into your clipboard!
 
 It takes about a second, and nothing gets added to your chat.
 
