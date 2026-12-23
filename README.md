@@ -1,16 +1,18 @@
-# smart-copy: one key to copy the right part of Claude's answer
+# smart-copy: Alt+C copies the command out of Claude's answer
 
 Claude answers with a command and an explanation. You only want the command, to paste it into your other terminal. Press **Alt+C**:
 
-```
-> how do I undo my last git commit but keep the changes?
+```text
+> how do I undo my last git commit
+  but keep the changes?
 
-● git reset --soft HEAD~1
+* git reset --soft HEAD~1
 
-  Changes stay staged. Use git reset HEAD~1 to keep them unstaged.
-  If you already pushed, this needs a force push afterwards.
+  Changes stay staged. Use git reset HEAD~1
+  to keep them unstaged. If you already
+  pushed, this needs a force push afterwards.
 
-  Alt+C → Copied: git reset --soft HEAD~1
+[Alt+C] Copied: git reset --soft HEAD~1
 ```
 
 Two commands in the answer, and you get the one you asked for. No mouse, no highlighting.
@@ -31,7 +33,7 @@ Answer `y`, then press Enter to install it for all your projects.
 
 Alt+C asks the model you are already chatting with: "Which part of your last message does this person want to paste?" **The whole chat helps it choose, but it only copies from the last message.** It is told to leave out passwords and keys, unless you asked for one.
 
-Each press sends one extra request, which counts toward your Claude usage.
+Each press uses about as much as one more short message to Claude.
 
 ## If Alt+C does nothing
 
