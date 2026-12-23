@@ -22,11 +22,9 @@ user@laptop:~/project$ claude
   to keep them unstaged. If you already
   pushed, this needs a force push afterwards.
 
-> _
+> _   -._.- here the user presses alt+c -._.-
   smart-copy: Copied: git reset --soft HEAD~1
 ```
-
-**Alt+C** has copied `git reset --soft HEAD~1` into your clipboard!
 
 It takes about a second, and nothing gets added to your chat.
 
