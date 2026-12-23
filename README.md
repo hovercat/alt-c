@@ -1,14 +1,15 @@
-# smart-copy: Alt+C copies the command out of Claude's answer
+# The agentic `CTRL-C`: **`ALT(ernative)-C`**
 
-Claude answers with a command and an explanation. You only want the command, to paste it into your other terminal. Press **Alt+C**:
+**Ctrl+C** in Claude should know what you want to copy, right?
+
 
 ```text
 user@laptop:~/project$ claude
 
-   #######
-   # ### #    Claude Code
-  #########   ~/project
-   # # # #
+  .--[_]--.
+  |  ---  |   Claude Code
+  |  ---  |   ~/project
+  '-------'
 
 > how do I undo my last git commit
   but keep the changes?
@@ -22,11 +23,14 @@ user@laptop:~/project$ claude
   pushed, this needs a force push afterwards.
 
 > _
+  smart-copy: Copied: git reset --soft HEAD~1
 ```
 
 **Alt+C** has copied `git reset --soft HEAD~1` into your clipboard!
 
 It takes about a second, and nothing gets added to your chat.
+
+*From here on, everything is written by AI.*
 
 ## Install
 
