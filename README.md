@@ -1,12 +1,19 @@
 # smart-copy: one key to copy the right part of Claude's answer
 
-You ask Claude Code how to list files by size. You get two paragraphs and, in the middle, `ls -lhS`. Press **Alt+C** and only that command is in your clipboard. Nothing highlighted, no mouse.
+Claude answers with a command and an explanation. You only want the command, to paste it into your other terminal. Press **Alt+C**:
 
-| Claude just wrote | Alt+C copies |
-| --- | --- |
-| An explanation with a command in it | `ls -lh` |
-| A text to Bob, with comments around it | `Hey Bob, dinner's at 8.` |
-| Small talk | the whole message |
+```
+> how do I undo my last git commit but keep the changes?
+
+● git reset --soft HEAD~1
+
+  Changes stay staged. Use git reset HEAD~1 to keep them unstaged.
+  If you already pushed, this needs a force push afterwards.
+
+  Alt+C → Copied: git reset --soft HEAD~1
+```
+
+Two commands in the answer, and you get the one you asked for. No mouse, no highlighting.
 
 It takes about a second, and nothing gets added to your chat.
 
