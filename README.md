@@ -33,6 +33,8 @@ It takes about a second, and nothing gets added to your chat.
 
 ## Install
 
+### Claude Code
+
 Paste this into Claude Code:
 
 ```
@@ -41,11 +43,23 @@ Paste this into Claude Code:
 
 Answer `y`, then press Enter to install it for all your projects.
 
+### GitHub Copilot CLI
+
+Run this in your terminal:
+
+```
+copilot plugin marketplace add hovercat/alt-c
+copilot plugin install alt-c@alt-c
+python3 ~/.copilot/installed-plugins/alt-c/alt-c/copilot/copilot_keys.py install
+```
+
+Copilot's keys can't be changed. So the last line puts a small program in front of `copilot` that catches Alt+C and passes everything else on. It also sets Copilot's status line, which shows what the key did. You need [uv](https://docs.astral.sh/uv/).
+
 ## How does it know what I want?
 
 Alt+C asks the model you are already chatting with: "Which part of your last message does this person want to paste?" **The whole chat helps it choose, but it only copies from the last message.** It is told to leave out passwords and keys, unless you asked for one.
 
-Each press uses about as much as one more short message to Claude.
+Each press uses about as much as one more short message to Claude. In Copilot, GPT-6 Luna chooses instead, from the last few messages.
 
 ## If Alt+C does nothing
 
@@ -53,4 +67,4 @@ Each press uses about as much as one more short message to Claude.
 - If Claude is asking you a question, answer that first.
 - I use it on Linux. Mac and Windows are untested.
 
-To use another key, change `key: 'c'` in `hooks/register.ts`.
+To use another key, change `key: 'c'` in `hooks/register.ts`, or `"c"` in `copilot/mod.json` for Copilot.
