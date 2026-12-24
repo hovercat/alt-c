@@ -1,6 +1,6 @@
-# The alternative CTRL-C: ALT-C - a claude plugin that copy/pastes what's right
+# The alternative CTRL-C: ALT-C - a plugin for Claude and Copilot that copy/pastes what's right
 
-**Ctrl+C** in Claude should know what you want to copy, right?
+**Ctrl+C** in Claude or Copilot should know what you want to copy, right?
 
 
 ```text
@@ -26,7 +26,7 @@ user@laptop:~/project$ claude
   alt-c: Copied: git reset --soft HEAD~1
 ```
 
-It takes about a second, and nothing gets added to your chat.
+It takes about a second in Claude and 5 to 9 in Copilot, and nothing gets added to your chat.
 
 > [!IMPORTANT]
 > **From here on, everything is written by AI.**
@@ -57,13 +57,14 @@ Copilot's keys can't be changed. So the last line puts a small program in front 
 
 ## How does it know what I want?
 
-Alt+C asks the model you are already chatting with: "Which part of your last message does this person want to paste?" **The whole chat helps it choose, but it only copies from the last message.** It is told to leave out passwords and keys, unless you asked for one.
+Alt+C asks a model: "Which part of your last message does this person want to paste?" **The chat helps it choose, but it only copies from the last message.** It is told to leave out passwords and keys, unless you asked for one.
 
-Each press uses about as much as one more short message to Claude. In Copilot, GPT-6 Luna chooses instead, from the last few messages.
+- **In Claude Code** it's the model you are already chatting with, and it knows the whole chat. Each press uses about as much as one more short message.
+- **In Copilot** it's GPT-6 Luna, and it knows the last few messages.
 
 ## If Alt+C does nothing
 
-- Claude has to answer once before there is something to copy.
+- There has to be an answer in the chat before there is something to copy.
 - If Claude is asking you a question, answer that first.
 - I use it on Linux. Mac and Windows are untested.
 
