@@ -28,7 +28,8 @@ user@laptop:~/project$ claude
 
 It takes about a second, and nothing gets added to your chat.
 
-*From here on, everything is written by AI.*
+> [!IMPORTANT]
+> **From here on, everything is written by AI.**
 
 ## Install
 
