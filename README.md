@@ -1,4 +1,4 @@
-# The agentic `CTRL-C`: **`ALT(ernative)-C`**
+# The alternative CTRL-C: ALT-C - a claude plugin that copy/pastes what's right
 
 **Ctrl+C** in Claude should know what you want to copy, right?
 
@@ -23,7 +23,7 @@ user@laptop:~/project$ claude
   pushed, this needs a force push afterwards.
 
 > _   -._.- here the user presses alt+c -._.-
-  smart-copy: Copied: git reset --soft HEAD~1
+  alt-c: Copied: git reset --soft HEAD~1
 ```
 
 It takes about a second, and nothing gets added to your chat.
@@ -36,7 +36,7 @@ It takes about a second, and nothing gets added to your chat.
 Paste this into Claude Code:
 
 ```
-/plugin install smart-copy --marketplace hovercat/smart-copy
+/plugin install alt-c --marketplace hovercat/alt-c
 ```
 
 Answer `y`, then press Enter to install it for all your projects.
