@@ -15,7 +15,7 @@ let isRunning = false
 
 // The fork reads the conversation but adds nothing to it.
 export async function altC($: EngineInterface) {
-  $.ui.status('ALT-C: thinking…')
+  $.ui.status('thinking…')
   const reply = await $.model.fork({ prompt: PROMPT, effort: 'low' })
   if (!reply.isAnswered) return `Copy failed: ${reply.reason}`
 
