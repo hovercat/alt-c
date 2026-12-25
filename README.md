@@ -31,7 +31,7 @@ user@laptop:~/project$ claude
 It takes about a second in Claude and 5 to 9 in Copilot, and nothing gets added to your chat.
 
 > [!IMPORTANT]
-> **From here on, everything is written by AI.**
+> **From here on, everything is written by AI, the code too.** It was made with lots of care, using Claude Opus 5.6 and [reply-alt](https://github.com/hovercat/reply-alt).
 
 ## Install
 
