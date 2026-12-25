@@ -1,1 +1,1 @@
-{ "name": "alt-c", "version": "0.1.0", "description": "Press Alt+C to copy the part of the last answer you want to paste, in Claude Code and Copilot" }
+{ "name": "alt-c", "version": "0.1.0", "license": "CC-BY-4.0", "description": "Press Alt+C to copy the part of the last answer you want to paste, in Claude Code and Copilot" }

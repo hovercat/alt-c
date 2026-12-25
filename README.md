@@ -69,3 +69,7 @@ Alt+C asks a model: "Which part of your last message does this person want to pa
 - I use it on Linux. Mac and Windows are untested.
 
 To use another key, change `key: 'c'` in `hooks/register.ts`, or `"c"` in `copilot/mod.json` for Copilot.
+
+## License
+
+[CC BY 4.0](LICENSE): use, change and share it, also commercially, as long as you credit hovercat.
