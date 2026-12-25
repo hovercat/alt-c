@@ -1,6 +1,6 @@
 # The alternative CTRL-C: ALT-C - a plugin for Claude and Copilot that copy/pastes what's right
 
-[![tests](https://github.com/hovercat/alt-c/actions/workflows/test.yml/badge.svg)](https://github.com/hovercat/alt-c/actions/workflows/test.yml)
+[![tests](https://github.com/hovercat/alt-c/actions/workflows/test.yml/badge.svg)](https://github.com/hovercat/alt-c/actions/workflows/test.yml) [![safety](https://github.com/hovercat/alt-c/actions/workflows/safety.yml/badge.svg)](https://github.com/hovercat/alt-c/actions/workflows/safety.yml)
 
 **Ctrl+C** in Claude or Copilot should know what you want to copy, right?
 
@@ -71,6 +71,14 @@ Alt+C asks a model: "Which part of your last message does this person want to pa
 - I use it on Linux. Mac and Windows are untested.
 
 To use another key, change `key: 'c'` in `hooks/register.ts`, or `"c"` in `copilot/mod.json` for Copilot.
+
+## Is it safe?
+
+- **It reads** your chat, and only when you press Alt+C.
+- **It sends** the chat to Claude in Claude Code, or the last few messages to GitHub Copilot in Copilot. Nowhere else.
+- **It changes** your clipboard. In Copilot, its installer also puts the small program in front of `copilot` and sets the status line.
+
+On every change, GitHub runs the tests, looks for passwords and keys in all commits, and checks the code for known kinds of security holes. The badges at the top show the result. That finds many mistakes, but it's no guarantee, so feel free to read the code.
 
 ## License
 
