@@ -1,5 +1,7 @@
 # The alternative CTRL-C: ALT-C - a plugin for Claude and Copilot that copy/pastes what's right
 
+[![tests](https://github.com/hovercat/alt-c/actions/workflows/test.yml/badge.svg)](https://github.com/hovercat/alt-c/actions/workflows/test.yml)
+
 **Ctrl+C** in Claude or Copilot should know what you want to copy, right?
 
 
